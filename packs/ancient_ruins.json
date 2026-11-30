@@ -1,0 +1,32 @@
+{
+  "pack": "ancient_ruins",
+  "source_root": "mobs/mobs (rafa)",
+  "output_root": "mobs/mobs (rafa)",
+  "frame_duration_ms": 100,
+  "mobs": [
+    {
+      "name": "Stone Golem",
+      "output": "Stone  Golem/stone_golem.ase",
+      "frame": { "w": 224, "h": 192 },
+      "animations": [
+        { "tag": "idle_E",  "sheet": "Stone  Golem/Stone-golem-idle-224x192.png",   "expect_frames": 8  },
+        { "tag": "run_E",   "sheet": "Stone  Golem/Stone-golem-run-224x192.png",    "expect_frames": 8  },
+        { "tag": "melee_E", "sheet": "Stone  Golem/Stone-golem-attack-224x192.png", "expect_frames": 17 },
+        { "tag": "hurt_E",  "sheet": "Stone  Golem/Stone-golem-hurt-224x192.png",   "expect_frames": 12 },
+        { "tag": "death_E", "sheet": "Stone  Golem/Stone-golem-death-224x192.png",  "expect_frames": 13 }
+      ]
+    },
+    {
+      "name": "Stone Golem v2",
+      "output": "Stone  Golem/stone_golem_v2.ase",
+      "frame": { "w": 224, "h": 192 },
+      "animations": [
+        { "tag": "idle_E",  "sheet": "Stone  Golem/Stone-golem v2-idle-224x192.png",   "expect_frames": 8  },
+        { "tag": "run_E",   "sheet": "Stone  Golem/Stone-golem v2-run-224x192.png",    "expect_frames": 8  },
+        { "tag": "melee_E", "sheet": "Stone  Golem/Stone-golem v2-attack-224x192.png", "expect_frames": 17 },
+        { "tag": "hurt_E",  "sheet": "Stone  Golem/Stone-golem v2-hurt-224x192.png",   "expect_frames": 12 },
+        { "tag": "death_E", "sheet": "Stone  Golem/Stone-golem v2-death-224x192.png",  "expect_frames": 13 }
+      ]
+    }
+  ]
+}

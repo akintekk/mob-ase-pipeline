@@ -1,0 +1,73 @@
+{
+  "pack": "mountain",
+  "source_root": "mobs/mobs (rafa)",
+  "output_root": "mobs/mobs (rafa)",
+  "frame_duration_ms": 100,
+  "mobs": [
+    {
+      "name": "Greatsword Boss",
+      "output": "Boss/boss.ase",
+      "frame": { "w": 351, "h": 207 },
+      "animations": [
+        { "tag": "idle_E",    "sheet": "Boss/boss anims-idle.png",   "expect_frames": 8  },
+        { "tag": "run_E",     "sheet": "Boss/boss anims-walk.png",   "expect_frames": 10 },
+        { "tag": "melee_E",   "sheet": "Boss/boss anims-atk1.png",   "expect_frames": 16 },
+        { "tag": "melee_E_2", "sheet": "Boss/boss anims-atk2.png",   "expect_frames": 19 },
+        { "tag": "melee_E_3", "sheet": "Boss/boss anims-atk3.png",   "expect_frames": 24 },
+        { "tag": "hurt_E",    "sheet": "Boss/boss anims-hurt.png",   "expect_frames": 8  },
+        { "tag": "death_E",   "sheet": "Boss/boss anims-death.png",  "expect_frames": 10 }
+      ]
+    },
+    {
+      "name": "Orc",
+      "output": "Enemy 1/orc.ase",
+      "frame": { "w": 256, "h": 224 },
+      "animations": [
+        { "tag": "idle_E",    "sheet": "Enemy 1/enemy 1-idle.png",   "expect_frames": 8  },
+        { "tag": "run_E",     "sheet": "Enemy 1/enemy 1-walk.png",   "expect_frames": 8  },
+        { "tag": "melee_E",   "sheet": "Enemy 1/enemy 1-atk1.png",   "expect_frames": 16 },
+        { "tag": "melee_E_2", "sheet": "Enemy 1/enemy 1-atk2.png",   "expect_frames": 11 },
+        { "tag": "hurt_E",    "sheet": "Enemy 1/enemy 1-hurt.png",   "expect_frames": 7  },
+        { "tag": "death_E",   "sheet": "Enemy 1/enemy 1-death.png",  "expect_frames": 11 }
+      ]
+    },
+    {
+      "name": "Orc Brute",
+      "output": "Enemy 1/orc_brute.ase",
+      "frame": { "w": 256, "h": 224 },
+      "animations": [
+        { "tag": "idle_E",  "sheet": "Enemy 1/variation1/enemy 1 var1-idle.png",  "expect_frames": 8  },
+        { "tag": "run_E",   "sheet": "Enemy 1/variation1/enemy 1 var1-walk.png",  "expect_frames": 8  },
+        { "tag": "melee_E", "sheet": "Enemy 1/variation1/enemy 1 var1-atk1.png",  "expect_frames": 16 },
+        { "tag": "hurt_E",  "sheet": "Enemy 1/variation1/enemy 1 var1-hurt.png",  "expect_frames": 7  },
+        { "tag": "death_E", "sheet": "Enemy 1/variation1/enemy 1 var1-death.png", "expect_frames": 11 }
+      ]
+    },
+    {
+      "name": "Goblin",
+      "output": "Enemy 2/goblin.ase",
+      "frame": { "w": 160, "h": 128 },
+      "animations": [
+        { "tag": "idle_E",    "sheet": "Enemy 2/enemy 2-idle.png",   "expect_frames": 6  },
+        { "tag": "run_E",     "sheet": "Enemy 2/enemy 2-walk.png",   "expect_frames": 6  },
+        { "tag": "melee_E",   "sheet": "Enemy 2/enemy 2-atk1.png",   "expect_frames": 6  },
+        { "tag": "melee_E_2", "sheet": "Enemy 2/enemy 2-atk2.png",   "expect_frames": 9  },
+        { "tag": "hurt_E",    "sheet": "Enemy 2/enemy 2-hurt.png",   "expect_frames": 8  },
+        { "tag": "death_E",   "sheet": "Enemy 2/enemy 2-death.png",  "expect_frames": 10 }
+      ]
+    },
+    {
+      "name": "Pot Creature",
+      "output": "Pot Creature/pot_creature.ase",
+      "frame": { "w": 160, "h": 128 },
+      "animations": [
+        { "tag": "idle_E",    "sheet": "Pot Creature/Pot Creature-idle.png",  "expect_frames": 6  },
+        { "tag": "run_E",     "sheet": "Pot Creature/Pot Creature-walk.png",  "expect_frames": 8  },
+        { "tag": "melee_E",   "sheet": "Pot Creature/Pot Creature-atk1.png",  "expect_frames": 23 },
+        { "tag": "melee_E_2", "sheet": "Pot Creature/Pot Creature-atk2.png",  "expect_frames": 24 },
+        { "tag": "hurt_E",    "sheet": "Pot Creature/Pot Creature-hurt.png",  "expect_frames": 8  },
+        { "tag": "death_E",   "sheet": "Pot Creature/Pot Creature-death.png", "expect_frames": 8  }
+      ]
+    }
+  ]
+}

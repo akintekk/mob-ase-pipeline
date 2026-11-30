@@ -1,0 +1,257 @@
+{
+  "group": "crypt",
+  "mobs": [
+    {
+      "name": "Big Worm 1",
+      "id": "big_worm_1",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 220,
+        "defence": 8,
+        "attack": 18,
+        "dexterity": 4,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 40
+      },
+      "movement_preset": "Sentry",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Big Worm 1/big_worm_1_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 1.0,
+      "body_radius": 26,
+      "body_height": 60,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 220.0,
+          "patrol_radius": 200.0
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 2.0,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Big Worm 2",
+      "id": "big_worm_2",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 220,
+        "defence": 8,
+        "attack": 18,
+        "dexterity": 4,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 40
+      },
+      "movement_preset": "Sentry",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Big Worm 2/big_worm_2_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 1.0,
+      "body_radius": 26,
+      "body_height": 60,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 220.0,
+          "patrol_radius": 200.0
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 2.0,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Skeleton v1",
+      "id": "skeleton_v1",
+      "mob_type": "undead",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 120,
+        "defence": 6,
+        "attack": 12,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 25
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Skeleton/skeleton_v1_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 1.0,
+      "body_radius": 12,
+      "body_height": 30,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 240.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 48.0,
+          "attack_cooldown": 1.4,
+          "melee_combo_length": 2,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Skeleton v2",
+      "id": "skeleton_v2",
+      "mob_type": "undead",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 120,
+        "defence": 6,
+        "attack": 12,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 25
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Skeleton/skeleton_v2_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 1.0,
+      "body_radius": 12,
+      "body_height": 30,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 240.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 48.0,
+          "attack_cooldown": 1.4,
+          "melee_combo_length": 2,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Spider v1",
+      "id": "spider_v1",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 60,
+        "defence": 2,
+        "attack": 8,
+        "dexterity": 12,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 18
+      },
+      "movement_preset": "Charge",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Spider/spider_v1_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 1.0,
+      "body_radius": 10,
+      "body_height": 24,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 260.0,
+          "patrol_radius": 200.0,
+          "charge_cooldown": 3.0,
+          "charge_speed_multiplier": 2.0
+        },
+        "combat": {
+          "attack_range": 42.0,
+          "attack_cooldown": 1.0,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Spider v2",
+      "id": "spider_v2",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 60,
+        "defence": 2,
+        "attack": 8,
+        "dexterity": 12,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 18
+      },
+      "movement_preset": "Charge",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Spider/spider_v2_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 1.0,
+      "body_radius": 10,
+      "body_height": 24,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 260.0,
+          "patrol_radius": 200.0,
+          "charge_cooldown": 3.0,
+          "charge_speed_multiplier": 2.0
+        },
+        "combat": {
+          "attack_range": 42.0,
+          "attack_cooldown": 1.0,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    }
+  ]
+}

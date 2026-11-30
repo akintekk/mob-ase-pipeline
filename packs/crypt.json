@@ -1,0 +1,80 @@
+{
+  "pack": "crypt",
+  "source_root": "Tiled Files/EPIC RPG World Pack - Crypt V.1.6/Characters",
+  "output_root": "mobs/mobs (rafa)",
+  "frame_duration_ms": 100,
+  "mobs": [
+    {
+      "name": "Big Worm 1",
+      "output": "Big Worm 1/big_worm_1.ase",
+      "frame": { "w": 128, "h": 128 },
+      "animations": [
+        { "tag": "idle_E",    "sheet": "Big Worm 1/Big worm - 1-idle-8 frames.png",        "expect_frames": 8  },
+        { "tag": "melee_E",   "sheet": "Big Worm 1/Big worm - 1-appear-atk-29 frames.png", "expect_frames": 30 },
+        { "tag": "hurt_E",    "sheet": "Big Worm 1/Big worm - 1-hurt-8frames.png",         "expect_frames": 8  },
+        { "tag": "death_E",   "sheet": "Big Worm 1/Big worm - 1-death-12 frames.png",      "expect_frames": 12 },
+        { "tag": "retreat_E", "sheet": "Big Worm 1/Big worm - 1-retreat-32 frames.png",    "expect_frames": 31 }
+      ]
+    },
+    {
+      "name": "Big Worm 2",
+      "output": "Big Worm 2/big_worm_2.ase",
+      "frame": { "w": 128, "h": 128 },
+      "animations": [
+        { "tag": "idle_E",    "sheet": "Big Worm 2/Big worm - 2-idle-8 frames.png",        "expect_frames": 8  },
+        { "tag": "melee_E",   "sheet": "Big Worm 2/Big worm - 2-appear-atk-29 frames.png", "expect_frames": 30 },
+        { "tag": "hurt_E",    "sheet": "Big Worm 2/Big worm - 2-hurt-8frames.png",         "expect_frames": 8  },
+        { "tag": "death_E",   "sheet": "Big Worm 2/Big worm - 2-death-12 frames.png",      "expect_frames": 12 },
+        { "tag": "retreat_E", "sheet": "Big Worm 2/Big worm - 2-retreat-32 frames.png",    "expect_frames": 31 }
+      ]
+    },
+    {
+      "name": "Skeleton v1",
+      "output": "Skeleton/skeleton_v1.ase",
+      "frame": { "w": 128, "h": 128 },
+      "animations": [
+        { "tag": "idle_E",  "sheet": "Skeleton/skeleton-variation1-idle.png",   "expect_frames": 7  },
+        { "tag": "run_E",   "sheet": "Skeleton/skeleton-variation1-walk.png",   "expect_frames": 8  },
+        { "tag": "melee_E", "sheet": "Skeleton/skeleton-variation1-attack.png", "expect_frames": 17 },
+        { "tag": "hurt_E",  "sheet": "Skeleton/skeleton-variation1-hurt.png",   "expect_frames": 11 },
+        { "tag": "death_E", "sheet": "Skeleton/skeleton-variation1-death.png",  "expect_frames": 13 }
+      ]
+    },
+    {
+      "name": "Skeleton v2",
+      "output": "Skeleton/skeleton_v2.ase",
+      "frame": { "w": 128, "h": 128 },
+      "animations": [
+        { "tag": "idle_E",  "sheet": "Skeleton/skeleton-variation2-idle.png",   "expect_frames": 7  },
+        { "tag": "run_E",   "sheet": "Skeleton/skeleton-variation2-walk.png",   "expect_frames": 8  },
+        { "tag": "melee_E", "sheet": "Skeleton/skeleton-variation2-attack.png", "expect_frames": 17 },
+        { "tag": "hurt_E",  "sheet": "Skeleton/skeleton-variation2-hurt.png",   "expect_frames": 11 },
+        { "tag": "death_E", "sheet": "Skeleton/skeleton-variation2-death.png",  "expect_frames": 13 }
+      ]
+    },
+    {
+      "name": "Spider v1",
+      "output": "Spider/spider_v1.ase",
+      "frame": { "w": 64, "h": 64 },
+      "animations": [
+        { "tag": "idle_E",  "sheet": "Spider/Spider-variation1-idle.png",   "expect_frames": 8  },
+        { "tag": "run_E",   "sheet": "Spider/Spider-variation1-walk.png",   "expect_frames": 8  },
+        { "tag": "melee_E", "sheet": "Spider/Spider-variation1-atk.png",    "expect_frames": 12 },
+        { "tag": "hurt_E",  "sheet": "Spider/Spider-variation1-hurt.png",   "expect_frames": 6  },
+        { "tag": "death_E", "sheet": "Spider/Spider-variation1-death.png",  "expect_frames": 17 }
+      ]
+    },
+    {
+      "name": "Spider v2",
+      "output": "Spider/spider_v2.ase",
+      "frame": { "w": 64, "h": 64 },
+      "animations": [
+        { "tag": "idle_E",  "sheet": "Spider/Spider-variation2-idle.png",   "expect_frames": 8  },
+        { "tag": "run_E",   "sheet": "Spider/Spider-variation2-walk.png",   "expect_frames": 8  },
+        { "tag": "melee_E", "sheet": "Spider/Spider-variation2-atk.png",    "expect_frames": 12 },
+        { "tag": "hurt_E",  "sheet": "Spider/Spider-variation2-hurt.png",   "expect_frames": 6  },
+        { "tag": "death_E", "sheet": "Spider/Spider-variation2-death.png",  "expect_frames": 17 }
+      ]
+    }
+  ]
+}

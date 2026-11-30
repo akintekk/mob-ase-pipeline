@@ -1,0 +1,218 @@
+{
+  "pack": "moose",
+  "source_root": "mobs/mobs (rafa)",
+  "output_root": "mobs/mobs (rafa)",
+  "frame_duration_ms": 100,
+  "mobs": [
+    {
+      "name": "Moose 1",
+      "output": "Moose/moose_1.ase",
+      "frame": {
+        "w": 347,
+        "h": 192
+      },
+      "animations": [
+        {
+          "tag": "idle_E",
+          "sheet": "Moose/moose1-idle-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "run_E",
+          "sheet": "Moose/moose1-run-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "melee_E",
+          "sheet": "Moose/moose1-attack-no effects-347x192.png",
+          "expect_frames": 30
+        },
+        {
+          "tag": "hurt_E",
+          "sheet": "Moose/moose1-hurt-347x192.png",
+          "expect_frames": 6
+        },
+        {
+          "tag": "death_E",
+          "sheet": "Moose/moose1-death-347x192.png",
+          "expect_frames": 15
+        }
+      ]
+    },
+    {
+      "name": "Moose 2",
+      "output": "Moose/moose_2.ase",
+      "frame": {
+        "w": 347,
+        "h": 192
+      },
+      "animations": [
+        {
+          "tag": "idle_E",
+          "sheet": "Moose/moose2-idle-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "run_E",
+          "sheet": "Moose/moose2-run-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "melee_E",
+          "sheet": "Moose/moose2-attack-no effect-347x192.png",
+          "expect_frames": 30
+        },
+        {
+          "tag": "hurt_E",
+          "sheet": "Moose/moose2-hurt-347x192.png",
+          "expect_frames": 6
+        },
+        {
+          "tag": "death_E",
+          "sheet": "Moose/moose2-death-347x192.png",
+          "expect_frames": 15
+        }
+      ]
+    },
+    {
+      "name": "Moose 3",
+      "output": "Moose/moose_3.ase",
+      "frame": {
+        "w": 347,
+        "h": 192
+      },
+      "animations": [
+        {
+          "tag": "idle_E",
+          "sheet": "Moose/moose3-idle-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "run_E",
+          "sheet": "Moose/moose3-run-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "melee_E",
+          "sheet": "Moose/moose3-attack-no effects-347x192.png",
+          "expect_frames": 30
+        },
+        {
+          "tag": "hurt_E",
+          "sheet": "Moose/moose3-hurt-347x192.png",
+          "expect_frames": 6
+        },
+        {
+          "tag": "death_E",
+          "sheet": "Moose/moose3-death-347x192.png",
+          "expect_frames": 15
+        }
+      ]
+    },
+    {
+      "name": "Moose 4",
+      "output": "Moose/moose_4.ase",
+      "frame": {
+        "w": 347,
+        "h": 192
+      },
+      "animations": [
+        {
+          "tag": "idle_E",
+          "sheet": "Moose/moose4-idle-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "run_E",
+          "sheet": "Moose/moose4-run-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "melee_E",
+          "sheet": "Moose/moose4-attack-no effects-347x192.png",
+          "expect_frames": 30
+        },
+        {
+          "tag": "hurt_E",
+          "sheet": "Moose/moose4-hurt-347x192.png",
+          "expect_frames": 6
+        },
+        {
+          "tag": "death_E",
+          "sheet": "Moose/moose4-death-347x192.png",
+          "expect_frames": 15
+        }
+      ]
+    },
+    {
+      "name": "Moose 5",
+      "output": "Moose/moose_5.ase",
+      "frame": {
+        "w": 347,
+        "h": 192
+      },
+      "animations": [
+        {
+          "tag": "idle_E",
+          "sheet": "Moose/moose5-idle-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "run_E",
+          "sheet": "Moose/moose5-run-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "melee_E",
+          "sheet": "Moose/moose5-attack-no effect-347x192.png",
+          "expect_frames": 30
+        },
+        {
+          "tag": "hurt_E",
+          "sheet": "Moose/moose5-hurt-347x192.png",
+          "expect_frames": 6
+        },
+        {
+          "tag": "death_E",
+          "sheet": "Moose/moose5-death-347x192.png",
+          "expect_frames": 15
+        }
+      ]
+    },
+    {
+      "name": "Moose 6",
+      "output": "Moose/moose_6.ase",
+      "frame": {
+        "w": 347,
+        "h": 192
+      },
+      "animations": [
+        {
+          "tag": "idle_E",
+          "sheet": "Moose/moose6-idle-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "run_E",
+          "sheet": "Moose/moose6-run-347x192.png",
+          "expect_frames": 8
+        },
+        {
+          "tag": "melee_E",
+          "sheet": "Moose/moose6-attack-no effects-347x192.png",
+          "expect_frames": 30
+        },
+        {
+          "tag": "hurt_E",
+          "sheet": "Moose/moose6-hurt-347x192.png",
+          "expect_frames": 6
+        },
+        {
+          "tag": "death_E",
+          "sheet": "Moose/moose6-death-347x192.png",
+          "expect_frames": 15
+        }
+      ]
+    }
+  ]
+}

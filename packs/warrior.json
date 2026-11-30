@@ -1,0 +1,21 @@
+{
+  "pack": "warrior",
+  "source_root": "mobs/mobs (rafa)",
+  "output_root": "mobs/mobs (rafa)",
+  "frame_duration_ms": 100,
+  "mobs": [
+    {
+      "name": "Warrior",
+      "output": "Warrior/warrior.ase",
+      "frame": { "w": 144, "h": 96 },
+      "animations": [
+        { "tag": "idle_E",    "sheet": "Warrior/warrior-idle.png",             "expect_frames": 16 },
+        { "tag": "run_E",     "sheet": "Warrior/warrior-run.png",              "expect_frames": 8  },
+        { "tag": "melee_E",   "sheet": "Warrior/warrior-single swing 1.png",   "expect_frames": 11 },
+        { "tag": "melee_E_2", "sheet": "Warrior/warrior-single swing 3.png",   "expect_frames": 16 },
+        { "tag": "hurt_E",    "sheet": "Warrior/warrior-hurt.png",             "expect_frames": 8  },
+        { "tag": "death_E",   "sheet": "Warrior/warrior-death.png",            "expect_frames": 19 }
+      ]
+    }
+  ]
+}

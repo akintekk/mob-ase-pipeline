@@ -1,0 +1,380 @@
+{
+  "group": "beasts",
+  "mobs": [
+    {
+      "name": "Moose 1",
+      "id": "moose_1",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 240,
+        "defence": 9,
+        "attack": 22,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 60
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Moose/moose_1_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.5,
+      "body_radius": 22,
+      "body_height": 56,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 300.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 1.8,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Moose 2",
+      "id": "moose_2",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 240,
+        "defence": 9,
+        "attack": 22,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 60
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Moose/moose_2_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.5,
+      "body_radius": 22,
+      "body_height": 56,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 300.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 1.8,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Moose 3",
+      "id": "moose_3",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 240,
+        "defence": 9,
+        "attack": 22,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 60
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Moose/moose_3_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.5,
+      "body_radius": 22,
+      "body_height": 56,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 300.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 1.8,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Moose 4",
+      "id": "moose_4",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 240,
+        "defence": 9,
+        "attack": 22,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 60
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Moose/moose_4_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.5,
+      "body_radius": 22,
+      "body_height": 56,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 300.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 1.8,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Moose 5",
+      "id": "moose_5",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 240,
+        "defence": 9,
+        "attack": 22,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 60
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Moose/moose_5_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.5,
+      "body_radius": 22,
+      "body_height": 56,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 300.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 1.8,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Moose 6",
+      "id": "moose_6",
+      "mob_type": "beast",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 240,
+        "defence": 9,
+        "attack": 22,
+        "dexterity": 6,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 60
+      },
+      "movement_preset": "Patrol",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Moose/moose_6_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.5,
+      "body_radius": 22,
+      "body_height": 56,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 300.0,
+          "patrol_radius": 200.0,
+          "waypoint_count": 4
+        },
+        "combat": {
+          "attack_range": 70.0,
+          "attack_cooldown": 1.8,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Stone Golem",
+      "id": "stone_golem",
+      "mob_type": "construct",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 320,
+        "defence": 16,
+        "attack": 26,
+        "dexterity": 4,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 90
+      },
+      "movement_preset": "Sentry",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Stone  Golem/stone_golem_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.6,
+      "body_radius": 22,
+      "body_height": 54,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 240.0,
+          "patrol_radius": 200.0
+        },
+        "combat": {
+          "attack_range": 64.0,
+          "attack_cooldown": 1.9,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Stone Golem v2",
+      "id": "stone_golem_v2",
+      "mob_type": "construct",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 320,
+        "defence": 16,
+        "attack": 26,
+        "dexterity": 4,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 90
+      },
+      "movement_preset": "Sentry",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Stone  Golem/stone_golem_v2_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.6,
+      "body_radius": 22,
+      "body_height": 54,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 240.0,
+          "patrol_radius": 200.0
+        },
+        "combat": {
+          "attack_range": 64.0,
+          "attack_cooldown": 1.9,
+          "melee_combo_length": 1,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    },
+    {
+      "name": "Pot Creature",
+      "id": "pot_creature",
+      "mob_type": "construct",
+      "faction": "monsters",
+      "stats": {
+        "max_health": 110,
+        "defence": 12,
+        "attack": 12,
+        "dexterity": 5,
+        "max_mana": 0,
+        "mana_regeneration": 0,
+        "xp_drop": 28
+      },
+      "movement_preset": "Sentry",
+      "combat_preset": "Melee Rushdown",
+      "animation_mode": "AnimatedSprite2D",
+      "direction_mode": "4-dir (E/W only)",
+      "sprite_path": "res://mobs/mobs (rafa)/Pot Creature/pot_creature_frames.tres",
+      "spritesheet_json": "",
+      "collision_layers": 4,
+      "collision_masks": 1,
+      "save_behavior_scene": false,
+      "loot_table_path": "",
+      "sprite_scale": 0.8,
+      "body_radius": 14,
+      "body_height": 34,
+      "blackboard": {
+        "movement": {
+          "aggro_range": 220.0,
+          "patrol_radius": 200.0
+        },
+        "combat": {
+          "attack_range": 54.0,
+          "attack_cooldown": 1.4,
+          "melee_combo_length": 2,
+          "melee_combo_window": 1.25,
+          "melee_hit_window": 0.15
+        }
+      }
+    }
+  ]
+}
