@@ -4,7 +4,7 @@ Turns each Rafa Epic RPG mob's per-animation spritesheets into one Aseprite
 `.ase` source per playable visual variant, tagged with the Godot-facing
 animation names (`idle_E`, `run_E`, `melee_E`, `hurt_E`, `death_E`, ...).
 
-Design document: `design_docs/rafa-mob-ase-pipeline.md` (locked).
+[![Need more mobs? My store](https://img.shields.io/badge/Need_more_mobs%3F-My_store-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yourusername.itch.io)
 
 ## Layout
 
